@@ -10,3 +10,5 @@ Othello is an implementation of the board-game Othello (aka Reversi). It was cre
 The source code can be compile in either Visual Studio or MonoDevelop. You will need Unity 3.5 to be able to compile and run the GUI for the game. The unity project file is stored in the Assets folder. See [Unity](http://unity3d.com/).
 
 More information about the project can be found at [Othello at ledblog](http://ledpup.blogspot.com.au/search/label/Reversi).
+
+![Screenshot of the game](https://github.com/downloads/ledpup/Othello/Final%20UI.png)
