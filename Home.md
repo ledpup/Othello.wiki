@@ -1,4 +1,4 @@
-![Screenshot](https://github.com/ledpup/Othello/blob/master/OthelloScreenshot.png)
+<img align="Screenshot" width="640" src="https://github.com/ledpup/Othello/blob/master/OthelloScreenshot.png">
 # Intro
 
 Othello is an implementation of the board-game Othello (aka Reversi). It was created in Unity with C# as the programming language. It features:
