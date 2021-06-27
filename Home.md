@@ -2,14 +2,14 @@
 
 Othello is an implementation of the board-game Othello (aka Reversi). It was created in Unity with C# as the programming language. It features:
 
+<a href="https://github.com/ledpup/Othello/blob/master/OthelloScreenshot.png"><img alt="Screenshot" align="right" width="500" src="https://github.com/ledpup/Othello/blob/master/OthelloScreenshot.png"></a>
+
 * 3D animation of plays
 * Computer player (with opening book, transposition table, alpha-beta pruning negamax searching)
 * Undo/redo and replay of games
 * Displays archived game stats for each square
 * Displays potential plays
 * Save and load games
-
-<a href="https://github.com/ledpup/Othello/blob/master/OthelloScreenshot.png"><img alt="Screenshot" align="right" width="500" src="https://github.com/ledpup/Othello/blob/master/OthelloScreenshot.png"></a>
 
 # Setup Instructions
 
