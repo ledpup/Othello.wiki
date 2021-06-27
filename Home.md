@@ -1,4 +1,3 @@
-<img alt="Screenshot" align="right" width="640" src="https://github.com/ledpup/Othello/blob/master/OthelloScreenshot.png">
 # Intro
 
 Othello is an implementation of the board-game Othello (aka Reversi). It was created in Unity with C# as the programming language. It features:
@@ -9,6 +8,8 @@ Othello is an implementation of the board-game Othello (aka Reversi). It was cre
 * Displays archived game stats for each square
 * Displays potential plays
 * Save and load games
+
+<img alt="Screenshot" align="right" width="640" src="https://github.com/ledpup/Othello/blob/master/OthelloScreenshot.png">
 
 # Setup Instructions
 
