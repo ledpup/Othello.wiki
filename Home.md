@@ -9,7 +9,7 @@ Othello is an implementation of the board-game Othello (aka Reversi). It was cre
 * Displays potential plays
 * Save and load games
 
-<img alt="Screenshot" align="right" width="640" src="https://github.com/ledpup/Othello/blob/master/OthelloScreenshot.png">
+<a href="https://github.com/ledpup/Othello/blob/master/OthelloScreenshot.png"><img alt="Screenshot" align="right" width="500" src="https://github.com/ledpup/Othello/blob/master/OthelloScreenshot.png"></a>
 
 # Setup Instructions
 
